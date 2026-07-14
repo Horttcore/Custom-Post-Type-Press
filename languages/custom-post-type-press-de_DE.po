@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Post Type Press Releases v1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-06-11 12:00+0200\n"
+"Last-Translator: Ralf Hortt <mail@ralfhortt.dev>\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Cursor\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;_n_noop:1,2;_c,_nc:4c,1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgctxt "Post Type Slug"
+msgid "press-release"
+msgstr "pressemitteilung"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgctxt "post type general name"
+msgid "Press Releases"
+msgstr "Pressemitteilungen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgctxt "post type singular name"
+msgid "Press Release"
+msgstr "Pressemitteilung"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgctxt "Press Release"
+msgid "Add New"
+msgstr "Erstellen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Add New Press Release"
+msgstr "Pressemitteilung erstellen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Edit Press Release"
+msgstr "Pressemitteilung bearbeiten"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "New Press Release"
+msgstr "Neue Pressemitteilung"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "View Press Release"
+msgstr "Pressemitteilung ansehen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "View Press Releases"
+msgstr "Pressemitteilungen ansehen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Search Press Releases"
+msgstr "Pressemitteilungen durchsuchen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "No Press Releases found"
+msgstr "Keine Pressemitteilungen gefunden"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "No Press Releases found in Trash"
+msgstr "Keine Pressemitteilungen im Papierkorb gefunden"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Parent Press Release"
+msgstr "Übergeordnete Pressemitteilung"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "All Press Releases"
+msgstr "Alle Pressemitteilungen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press Release Archives"
+msgstr "Pressemitteilungs-Archiv"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press Release Attributes"
+msgstr "Pressemitteilungs-Attribute"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Insert into press release"
+msgstr "In Pressemitteilung einfügen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Uploaded to this press release"
+msgstr "Zu dieser Pressemitteilung hochgeladen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Featured image"
+msgstr "Beitragsbild"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Set featured image"
+msgstr "Beitragsbild festlegen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Remove featured image"
+msgstr "Beitragsbild entfernen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Use as featured image"
+msgstr "Als Beitragsbild verwenden"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press Releases"
+msgstr "Pressemitteilungen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press release updated."
+msgstr "Pressemitteilung aktualisiert."
+
+# @ default
+#: src/PostTypes/PressRelease.php
+msgid "Custom field updated."
+msgstr "Benutzerdefiniertes Feld aktualisiert."
+
+# @ default
+#: src/PostTypes/PressRelease.php
+msgid "Custom field deleted."
+msgstr "Benutzerdefiniertes Feld gelöscht."
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+#, php-format
+msgid "Press release restored to revision from %s"
+msgstr "Pressemitteilung von Revision %s wiederhergestellt"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press release published."
+msgstr "Pressemitteilung veröffentlicht."
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press release saved."
+msgstr "Pressemitteilung gespeichert."
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press release submitted."
+msgstr "Pressemitteilung zur Prüfung eingereicht."
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+#, php-format
+msgid "Press release scheduled for: <strong>%1$s</strong>."
+msgstr "Pressemitteilung für <strong>%1$s</strong> geplant."
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "M j, Y @ G:i"
+msgstr "j. M Y, G:i"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Press release draft updated."
+msgstr "Pressemitteilungs-Entwurf aktualisiert."
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "View press release"
+msgstr "Pressemitteilung ansehen"
+
+# @ custom-post-type-press
+#: src/PostTypes/PressRelease.php
+msgid "Preview press release"
+msgstr "Pressemitteilungs-Vorschau"

@@ -1,0 +1,93 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "4078714539ee4ff0fb70642d2d294586",
+    "packages": [
+        {
+            "name": "ralfhortt/wp-custom-post-type",
+            "version": "2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Horttcore/wp-custom-post-type.git",
+                "reference": "1b28ff4ddc874ba9abaa818f842b37d27a2f6d51"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Horttcore/wp-custom-post-type/zipball/1b28ff4ddc874ba9abaa818f842b37d27a2f6d51",
+                "reference": "1b28ff4ddc874ba9abaa818f842b37d27a2f6d51",
+                "shasum": ""
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "RalfHortt\\CustomPostType\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ralf Hortt",
+                    "email": "mail@ralfhortt.dev"
+                }
+            ],
+            "description": "A custom post type helper",
+            "support": {
+                "issues": "https://github.com/Horttcore/wp-custom-post-type/issues",
+                "source": "https://github.com/Horttcore/wp-custom-post-type/tree/2.0.0"
+            },
+            "time": "2023-02-17T22:17:10+00:00"
+        },
+        {
+            "name": "ralfhortt/wp-plugin",
+            "version": "2.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Horttcore/wp-plugin.git",
+                "reference": "3c63d3ad1c982f6156403a198375a962f66c3d5a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Horttcore/wp-plugin/zipball/3c63d3ad1c982f6156403a198375a962f66c3d5a",
+                "reference": "3c63d3ad1c982f6156403a198375a962f66c3d5a",
+                "shasum": ""
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "RalfHortt\\Plugin\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ralf Hortt",
+                    "email": "me@horttcore.de"
+                }
+            ],
+            "description": "A WordPress plugin helper",
+            "support": {
+                "issues": "https://github.com/Horttcore/wp-plugin/issues",
+                "source": "https://github.com/Horttcore/wp-plugin/tree/master"
+            },
+            "time": "2020-01-09T19:36:12+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

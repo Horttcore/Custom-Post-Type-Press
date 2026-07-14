@@ -1,0 +1,25 @@
+{
+    "name": "ralfhortt/custom-post-type-press",
+    "description": "A WordPress custom post type for managing press releases",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ralf Hortt",
+            "email": "mail@ralfhortt.dev"
+        }
+    ],
+    "minimum-stability": "stable",
+    "config": {
+        "autoloader-suffix": "Press"
+    },
+    "autoload": {
+        "psr-4": {
+            "RalfHortt\\CustomPostTypePress\\": "src/"
+        }
+    },
+    "require": {
+        "ralfhortt/wp-custom-post-type": "2.0.0",
+        "ralfhortt/wp-plugin": "2.0.1"
+    }
+}

@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'ralfhortt/custom-post-type-press',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '7c0a56da9edb0e8e8ab0a152f38a3c7ec12ce2f5',
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => true,
+    ),
+    'versions' => array(
+        'ralfhortt/custom-post-type-press' => array(
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '7c0a56da9edb0e8e8ab0a152f38a3c7ec12ce2f5',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'ralfhortt/wp-custom-post-type' => array(
+            'pretty_version' => '2.0.0',
+            'version' => '2.0.0.0',
+            'reference' => '1b28ff4ddc874ba9abaa818f842b37d27a2f6d51',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../ralfhortt/wp-custom-post-type',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'ralfhortt/wp-plugin' => array(
+            'pretty_version' => '2.0.1',
+            'version' => '2.0.1.0',
+            'reference' => '3c63d3ad1c982f6156403a198375a962f66c3d5a',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../ralfhortt/wp-plugin',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);
